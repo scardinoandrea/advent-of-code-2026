@@ -23,17 +23,20 @@ const badges = [
   badge('PLAYER 1', 'ANDREA', 'D97BA6'),
   badge('★ STARS', `${totalStars}/${maxStars}`, 'F7CFE0'),
   badge('DAYS', `${clearedDays}/${days.length}`, '8D9A93'),
-  badge('MODE', 'cozy', 'F2B5CF'),
 ].join('\n');
+
+// Puzzles unlock at midnight US Eastern (05:00 UTC).
+const isUnlocked = (day) => Date.now() >= Date.UTC(2026, 11, Number(day), 5);
 
 const levelRows = days.map(([day, { title, stars }]) => {
   const solutionPath = `day${day}/solution.js`;
-  const puzzle = title ? title.replaceAll('|', '\\|') : '_???_';
+  const puzzleName = title ? title.replaceAll('|', '\\|') : `Day ${Number(day)}`;
+  const puzzle = isUnlocked(day) ? `[${puzzleName}](https://adventofcode.com/2026/day/${Number(day)})` : '_???_';
   const solution = existsSync(join(root, solutionPath)) ? `[\`day${day}\`](./${solutionPath})` : '—';
   return `| ${day} | ${puzzle} | ${STATUS[Math.min(stars, 2)] ?? STATUS[0]} | ${solution} |`;
 });
 
-const levels = ['| day | puzzle | ★ | solution |', '| :-: | :----- | :-: | :------- |', ...levelRows].join('\n');
+const levels = ['| day | puzzle | ★ | solution |', '| :-: | :-: | :-: | :-: |', ...levelRows].join('\n');
 
 const replaceBlock = (text, name, content) => {
   const pattern = new RegExp(`(<!-- ${name}:START -->)[\\s\\S]*?(<!-- ${name}:END -->)`);
