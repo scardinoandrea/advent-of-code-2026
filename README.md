@@ -4,8 +4,8 @@
 
 <!-- SCORE-BADGES:START -->
 <img src="https://img.shields.io/badge/PLAYER%201-ANDREA-D97BA6?style=for-the-badge&labelColor=3A3A3A" />
-<img src="https://img.shields.io/badge/%E2%98%85%20STARS-2%2F24-F7CFE0?style=for-the-badge&labelColor=3A3A3A" />
-<img src="https://img.shields.io/badge/DAYS-1%2F12-8D9A93?style=for-the-badge&labelColor=3A3A3A" />
+<img src="https://img.shields.io/badge/%E2%98%85%20STARS-4%2F24-F7CFE0?style=for-the-badge&labelColor=3A3A3A" />
+<img src="https://img.shields.io/badge/DAYS-2%2F12-8D9A93?style=for-the-badge&labelColor=3A3A3A" />
 <!-- SCORE-BADGES:END -->
 
 <!-- CONSOLE:START -->
@@ -25,7 +25,7 @@
    │  │     ╰─ ✦                         │  │
    │  │     ┌──────────────────────────┐ │  │
    │  │     │ PLAYER 1 ....Andrea...   │ │  │
-   │  │     │ >>>  ★ 02/24   008%      │ │  │
+   │  │     │ >>>  ★ 04/24   017%      │ │  │
    │  │     └──────────────────────────┘ │  │
    │  ╰──────────────────────────────────╯  │
    ├────────────────────────────────────────┤
@@ -51,9 +51,9 @@
 | day | puzzle | ★ | solution |
 | :-: | :-: | :-: | :-: |
 | 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | 💖 | [`day01`](./day01/solution.js) |
-| 02 | _???_ | 🔒 | — |
-| 03 | _???_ | 🔒 | — |
-| 04 | _???_ | 🔒 | — |
+| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | 💖 | [`day02`](./day02/solution.js) |
+| 03 | [Foggy Forest](https://adventofcode.com/2026/day/3) | 🔒 | — |
+| 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | 🔒 | — |
 | 05 | _???_ | 🔒 | — |
 | 06 | _???_ | 🔒 | — |
 | 07 | _???_ | 🔒 | — |
